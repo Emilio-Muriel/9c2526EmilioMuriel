@@ -1,0 +1,7 @@
+#Emilio Muriel 9C 5-sep-2025
+age = 14
+name = "Emilio_Muriel_Echeverry" 
+counter = 0
+counter += 1
+print(name)
+print("Counter:", counter)
